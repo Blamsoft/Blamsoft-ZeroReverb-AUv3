@@ -1,0 +1,1154 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		080438EC1BC49FCC00DD6D3C /* DSPKernel.mm in Sources */ = {isa = PBXBuildFile; fileRef = 080438D81BC49F9300DD6D3C /* DSPKernel.mm */; };
+		080438ED1BC49FD200DD6D3C /* ReverbAU.mm in Sources */ = {isa = PBXBuildFile; fileRef = 080438DA1BC49F9300DD6D3C /* ReverbAU.mm */; };
+		080438EE1BC49FD900DD6D3C /* ReverbAU.h in Headers */ = {isa = PBXBuildFile; fileRef = 080438D91BC49F9300DD6D3C /* ReverbAU.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		080438EF1BC49FDE00DD6D3C /* ZeroFXReverbFramework.h in Headers */ = {isa = PBXBuildFile; fileRef = 080438DB1BC49F9300DD6D3C /* ZeroFXReverbFramework.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		080438F01BC49FE700DD6D3C /* ReverbViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080438DC1BC49F9300DD6D3C /* ReverbViewController.swift */; };
+		080438F11BC49FED00DD6D3C /* ReverbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080438DE1BC49F9300DD6D3C /* ReverbView.swift */; };
+		080438FB1BC4A0E000DD6D3C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080438F21BC4A0E000DD6D3C /* AppDelegate.swift */; };
+		080438FC1BC4A0E000DD6D3C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 080438F31BC4A0E000DD6D3C /* Assets.xcassets */; };
+		080438FD1BC4A0E000DD6D3C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 080438F51BC4A0E000DD6D3C /* LaunchScreen.storyboard */; };
+		080439001BC4A0E000DD6D3C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080438FA1BC4A0E000DD6D3C /* ViewController.swift */; };
+		080439071BC4A19B00DD6D3C /* ZeroFXReverbAppEx.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080439041BC4A19B00DD6D3C /* ZeroFXReverbAppEx.swift */; };
+		0804390B1BC5E1D200DD6D3C /* reverb.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 080439091BC5E1D200DD6D3C /* reverb.cpp */; };
+		0804390C1BC5E1D200DD6D3C /* reverb.h in Headers */ = {isa = PBXBuildFile; fileRef = 0804390A1BC5E1D200DD6D3C /* reverb.h */; };
+		0804391E1BC77B6F00DD6D3C /* CircularSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0804391D1BC77B6F00DD6D3C /* CircularSlider.swift */; };
+		080439211BC8883900DD6D3C /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0804391F1BC8883900DD6D3C /* MainInterface.storyboard */; };
+		0846B34A1BD846E200E0A540 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0846B3481BD846E200E0A540 /* Main.storyboard */; };
+		0846B34E1BD847AF00E0A540 /* UserManualViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0846B34D1BD847AF00E0A540 /* UserManualViewController.swift */; };
+		0846B3501BD848CC00E0A540 /* ZeroReverbUserManual.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 0846B34F1BD848CC00E0A540 /* ZeroReverbUserManual.pdf */; };
+		08ECBCF21BCCB0A7007C8EDC /* Blamsoft.png in Resources */ = {isa = PBXBuildFile; fileRef = 08ECBCF01BCCB0A7007C8EDC /* Blamsoft.png */; };
+		08ECBCF71BCF27E9007C8EDC /* LinearSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08ECBCF61BCF27E9007C8EDC /* LinearSlider.swift */; };
+		08ECBCFA1BD01AE2007C8EDC /* ZeroReverbLogo.png in Resources */ = {isa = PBXBuildFile; fileRef = 08ECBCF81BD01AE2007C8EDC /* ZeroReverbLogo.png */; };
+		91236D6A1B08F52E00734C5E /* ZeroFXReverbFramework.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */; };
+		91236D6B1B08F52E00734C5E /* ZeroFXReverbFramework.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		91236D811B08F59300734C5E /* ZeroFXReverbAppExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 91236D771B08F59300734C5E /* ZeroFXReverbAppExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		91236D891B08F66200734C5E /* SimplePlayEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91236D871B08F66200734C5E /* SimplePlayEngine.swift */; };
+		91236D8A1B08F66200734C5E /* SimplePlayEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91236D871B08F66200734C5E /* SimplePlayEngine.swift */; };
+		91802C7F1B0408E600B75FE2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 91802C7D1B0408E600B75FE2 /* Main.storyboard */; };
+		91D3DA3B1B027F31008FFFBB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D3DA3A1B027F31008FFFBB /* AppDelegate.swift */; };
+		91D3DA3D1B027F31008FFFBB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D3DA3C1B027F31008FFFBB /* ViewController.swift */; };
+		91D3DA421B027F31008FFFBB /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 91D3DA411B027F31008FFFBB /* Images.xcassets */; };
+		91D3DA451B027F31008FFFBB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 91D3DA431B027F31008FFFBB /* LaunchScreen.storyboard */; };
+		91E715C41B0AABAB00BD598C /* ZeroFXReverbFramework.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */; };
+		927A95A11B1D3FFF007C1F90 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927A95A01B1D3FFF007C1F90 /* AudioToolbox.framework */; };
+		927A95A31B1D400C007C1F90 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927A95A21B1D400C007C1F90 /* AVFoundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		91236D681B08F52E00734C5E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91D3DA0C1B023C03008FFFBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91236D541B08F52D00734C5E;
+			remoteInfo = "FilterDemoFramework-iOS";
+		};
+		91236D7F1B08F59300734C5E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91D3DA0C1B023C03008FFFBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91236D761B08F59300734C5E;
+			remoteInfo = "FilterDemoAppExtension-iOS";
+		};
+		9152BF261B0957AC00D8C6A4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91D3DA0C1B023C03008FFFBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91236D541B08F52D00734C5E;
+			remoteInfo = "FilterDemoFramework-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		91236D6F1B08F52E00734C5E /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				91236D6B1B08F52E00734C5E /* ZeroFXReverbFramework.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91236D851B08F59300734C5E /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				91236D811B08F59300734C5E /* ZeroFXReverbAppExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		080438D61BC49F9300DD6D3C /* BufferedAudioBus.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = BufferedAudioBus.hpp; path = ZeroFXReverbFramework/BufferedAudioBus.hpp; sourceTree = SOURCE_ROOT; };
+		080438D71BC49F9300DD6D3C /* DSPKernel.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = DSPKernel.hpp; path = ZeroFXReverbFramework/DSPKernel.hpp; sourceTree = SOURCE_ROOT; };
+		080438D81BC49F9300DD6D3C /* DSPKernel.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = DSPKernel.mm; path = ZeroFXReverbFramework/DSPKernel.mm; sourceTree = SOURCE_ROOT; };
+		080438D91BC49F9300DD6D3C /* ReverbAU.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ReverbAU.h; path = ZeroFXReverbFramework/ReverbAU.h; sourceTree = SOURCE_ROOT; };
+		080438DA1BC49F9300DD6D3C /* ReverbAU.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = ReverbAU.mm; path = ZeroFXReverbFramework/ReverbAU.mm; sourceTree = SOURCE_ROOT; };
+		080438DB1BC49F9300DD6D3C /* ZeroFXReverbFramework.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ZeroFXReverbFramework.h; path = ZeroFXReverbFramework/ZeroFXReverbFramework.h; sourceTree = SOURCE_ROOT; };
+		080438DC1BC49F9300DD6D3C /* ReverbViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ReverbViewController.swift; path = ZeroFXReverbFramework/ReverbViewController.swift; sourceTree = SOURCE_ROOT; };
+		080438DD1BC49F9300DD6D3C /* ReverbDSPKernel.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = ReverbDSPKernel.hpp; path = ZeroFXReverbFramework/ReverbDSPKernel.hpp; sourceTree = SOURCE_ROOT; };
+		080438DE1BC49F9300DD6D3C /* ReverbView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ReverbView.swift; path = ZeroFXReverbFramework/ReverbView.swift; sourceTree = SOURCE_ROOT; };
+		080438DF1BC49F9300DD6D3C /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ZeroFXReverbFramework/Info.plist; sourceTree = SOURCE_ROOT; };
+		080438E01BC49F9300DD6D3C /* ParameterRamper.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = ParameterRamper.hpp; path = ZeroFXReverbFramework/ParameterRamper.hpp; sourceTree = SOURCE_ROOT; };
+		080438F21BC4A0E000DD6D3C /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ZeroFXReverbApp/AppDelegate.swift; sourceTree = SOURCE_ROOT; };
+		080438F31BC4A0E000DD6D3C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = ZeroFXReverbApp/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		080438F61BC4A0E000DD6D3C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		080438F91BC4A0E000DD6D3C /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ZeroFXReverbApp/Info.plist; sourceTree = SOURCE_ROOT; };
+		080438FA1BC4A0E000DD6D3C /* ViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ViewController.swift; path = ZeroFXReverbApp/ViewController.swift; sourceTree = SOURCE_ROOT; };
+		080439041BC4A19B00DD6D3C /* ZeroFXReverbAppEx.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ZeroFXReverbAppEx.swift; path = ZeroFXReverbAppExtension/ZeroFXReverbAppEx.swift; sourceTree = SOURCE_ROOT; };
+		080439051BC4A19B00DD6D3C /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ZeroFXReverbAppExtension/Info.plist; sourceTree = SOURCE_ROOT; };
+		080439091BC5E1D200DD6D3C /* reverb.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = reverb.cpp; path = ZeroFXReverbFramework/reverb.cpp; sourceTree = SOURCE_ROOT; };
+		0804390A1BC5E1D200DD6D3C /* reverb.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = reverb.h; path = ZeroFXReverbFramework/reverb.h; sourceTree = SOURCE_ROOT; };
+		0804391D1BC77B6F00DD6D3C /* CircularSlider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CircularSlider.swift; path = ZeroFXReverbFramework/CircularSlider.swift; sourceTree = SOURCE_ROOT; };
+		080439201BC8883900DD6D3C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = ZeroFXReverbAppExtension/Base.lproj/MainInterface.storyboard; sourceTree = SOURCE_ROOT; };
+		0846B3491BD846E200E0A540 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = ZeroFXReverbApp/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
+		0846B34D1BD847AF00E0A540 /* UserManualViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = UserManualViewController.swift; path = ZeroFXReverbApp/UserManualViewController.swift; sourceTree = SOURCE_ROOT; };
+		0846B34F1BD848CC00E0A540 /* ZeroReverbUserManual.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = ZeroReverbUserManual.pdf; path = ZeroFXReverbApp/ZeroReverbUserManual.pdf; sourceTree = SOURCE_ROOT; };
+		0846B3511BD84B8500E0A540 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		08ECBCF11BCCB0A7007C8EDC /* Base */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Base; path = ZeroFXReverbAppExtension/Base.lproj/Blamsoft.png; sourceTree = SOURCE_ROOT; };
+		08ECBCF61BCF27E9007C8EDC /* LinearSlider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = LinearSlider.swift; path = ZeroFXReverbFramework/LinearSlider.swift; sourceTree = SOURCE_ROOT; };
+		08ECBCF91BD01AE2007C8EDC /* Base */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Base; path = ZeroFXReverbAppExtension/Base.lproj/ZeroReverbLogo.png; sourceTree = SOURCE_ROOT; };
+		3E8E032C1B16387D0011624B /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		91236D0D1B08F42B00734C5E /* ZeroFXReverbApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZeroFXReverbApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ZeroFXReverbFramework.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		91236D771B08F59300734C5E /* ZeroFXReverbAppExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ZeroFXReverbAppExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		91236D871B08F66200734C5E /* SimplePlayEngine.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SimplePlayEngine.swift; sourceTree = "<group>"; };
+		9152BF291B0958E100D8C6A4 /* CoreAudioKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudioKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS9.0.sdk/System/Library/Frameworks/CoreAudioKit.framework; sourceTree = DEVELOPER_DIR; };
+		91802C7E1B0408E600B75FE2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		91D3DA381B027F31008FFFBB /* AUv3Host.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AUv3Host.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		91D3DA3A1B027F31008FFFBB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		91D3DA3C1B027F31008FFFBB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		91D3DA411B027F31008FFFBB /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		91D3DA441B027F31008FFFBB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		927A95A01B1D3FFF007C1F90 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS9.0.sdk/System/Library/Frameworks/AudioToolbox.framework; sourceTree = DEVELOPER_DIR; };
+		927A95A21B1D400C007C1F90 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS9.0.sdk/System/Library/Frameworks/AVFoundation.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		91236D0A1B08F42B00734C5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91236D6A1B08F52E00734C5E /* ZeroFXReverbFramework.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91236D511B08F52D00734C5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				927A95A31B1D400C007C1F90 /* AVFoundation.framework in Frameworks */,
+				927A95A11B1D3FFF007C1F90 /* AudioToolbox.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91236D741B08F59300734C5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91E715C41B0AABAB00BD598C /* ZeroFXReverbFramework.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91D3DA351B027F31008FFFBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		91236D0E1B08F42B00734C5E /* ZeroFXReverbApp */ = {
+			isa = PBXGroup;
+			children = (
+				080438F21BC4A0E000DD6D3C /* AppDelegate.swift */,
+				080438F31BC4A0E000DD6D3C /* Assets.xcassets */,
+				080438F51BC4A0E000DD6D3C /* LaunchScreen.storyboard */,
+				080438F91BC4A0E000DD6D3C /* Info.plist */,
+				0846B3481BD846E200E0A540 /* Main.storyboard */,
+				080438FA1BC4A0E000DD6D3C /* ViewController.swift */,
+				0846B34D1BD847AF00E0A540 /* UserManualViewController.swift */,
+				0846B34F1BD848CC00E0A540 /* ZeroReverbUserManual.pdf */,
+			);
+			name = ZeroFXReverbApp;
+			path = FilterDemoApp;
+			sourceTree = "<group>";
+		};
+		91236D561B08F52D00734C5E /* ZeroFXReverbFramework */ = {
+			isa = PBXGroup;
+			children = (
+				0804390A1BC5E1D200DD6D3C /* reverb.h */,
+				080439091BC5E1D200DD6D3C /* reverb.cpp */,
+				080438D61BC49F9300DD6D3C /* BufferedAudioBus.hpp */,
+				080438D71BC49F9300DD6D3C /* DSPKernel.hpp */,
+				080438D81BC49F9300DD6D3C /* DSPKernel.mm */,
+				080438D91BC49F9300DD6D3C /* ReverbAU.h */,
+				080438DA1BC49F9300DD6D3C /* ReverbAU.mm */,
+				080438DB1BC49F9300DD6D3C /* ZeroFXReverbFramework.h */,
+				080438DC1BC49F9300DD6D3C /* ReverbViewController.swift */,
+				080438DD1BC49F9300DD6D3C /* ReverbDSPKernel.hpp */,
+				080438DE1BC49F9300DD6D3C /* ReverbView.swift */,
+				080438DF1BC49F9300DD6D3C /* Info.plist */,
+				080438E01BC49F9300DD6D3C /* ParameterRamper.hpp */,
+				08ECBCF61BCF27E9007C8EDC /* LinearSlider.swift */,
+				0804391D1BC77B6F00DD6D3C /* CircularSlider.swift */,
+			);
+			name = ZeroFXReverbFramework;
+			path = FilterDemoFramework;
+			sourceTree = "<group>";
+		};
+		91236D781B08F59300734C5E /* ZeroFXReverbAppExtension */ = {
+			isa = PBXGroup;
+			children = (
+				08ECBCF81BD01AE2007C8EDC /* ZeroReverbLogo.png */,
+				08ECBCF01BCCB0A7007C8EDC /* Blamsoft.png */,
+				0804391F1BC8883900DD6D3C /* MainInterface.storyboard */,
+				080439041BC4A19B00DD6D3C /* ZeroFXReverbAppEx.swift */,
+				080439051BC4A19B00DD6D3C /* Info.plist */,
+			);
+			name = ZeroFXReverbAppExtension;
+			path = FilterDemoAppExtension;
+			sourceTree = "<group>";
+		};
+		91236D861B08F64600734C5E /* SimplePlayEngine */ = {
+			isa = PBXGroup;
+			children = (
+				91236D871B08F66200734C5E /* SimplePlayEngine.swift */,
+			);
+			name = SimplePlayEngine;
+			path = Utility;
+			sourceTree = SOURCE_ROOT;
+		};
+		9152BF2B1B0958E500D8C6A4 /* Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				927A95A21B1D400C007C1F90 /* AVFoundation.framework */,
+				927A95A01B1D3FFF007C1F90 /* AudioToolbox.framework */,
+				9152BF291B0958E100D8C6A4 /* CoreAudioKit.framework */,
+			);
+			name = "Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		91D3DA0B1B023C03008FFFBB = {
+			isa = PBXGroup;
+			children = (
+				3E8E032C1B16387D0011624B /* README.md */,
+				91236D861B08F64600734C5E /* SimplePlayEngine */,
+				91D3DA391B027F31008FFFBB /* AUv3Host */,
+				91236D0E1B08F42B00734C5E /* ZeroFXReverbApp */,
+				91236D561B08F52D00734C5E /* ZeroFXReverbFramework */,
+				91236D781B08F59300734C5E /* ZeroFXReverbAppExtension */,
+				9152BF2B1B0958E500D8C6A4 /* Frameworks and Libraries */,
+				91D3DA171B023C1E008FFFBB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		91D3DA171B023C1E008FFFBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				91D3DA381B027F31008FFFBB /* AUv3Host.app */,
+				91236D0D1B08F42B00734C5E /* ZeroFXReverbApp.app */,
+				91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */,
+				91236D771B08F59300734C5E /* ZeroFXReverbAppExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		91D3DA391B027F31008FFFBB /* AUv3Host */ = {
+			isa = PBXGroup;
+			children = (
+				91802C7D1B0408E600B75FE2 /* Main.storyboard */,
+				91D3DA3A1B027F31008FFFBB /* AppDelegate.swift */,
+				91D3DA3C1B027F31008FFFBB /* ViewController.swift */,
+				91D3DA411B027F31008FFFBB /* Images.xcassets */,
+				91D3DA431B027F31008FFFBB /* LaunchScreen.storyboard */,
+				0846B3511BD84B8500E0A540 /* Info.plist */,
+			);
+			path = AUv3Host;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		91236D521B08F52D00734C5E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				080438EF1BC49FDE00DD6D3C /* ZeroFXReverbFramework.h in Headers */,
+				080438EE1BC49FD900DD6D3C /* ReverbAU.h in Headers */,
+				0804390C1BC5E1D200DD6D3C /* reverb.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		91236D0C1B08F42B00734C5E /* ZeroFXReverbApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91236D271B08F42B00734C5E /* Build configuration list for PBXNativeTarget "ZeroFXReverbApp" */;
+			buildPhases = (
+				91236D091B08F42B00734C5E /* Sources */,
+				91236D0A1B08F42B00734C5E /* Frameworks */,
+				91236D0B1B08F42B00734C5E /* Resources */,
+				91236D6F1B08F52E00734C5E /* Embed Frameworks */,
+				91236D851B08F59300734C5E /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				91236D691B08F52E00734C5E /* PBXTargetDependency */,
+				91236D801B08F59300734C5E /* PBXTargetDependency */,
+			);
+			name = ZeroFXReverbApp;
+			productName = "FilterDemoApp-iOS";
+			productReference = 91236D0D1B08F42B00734C5E /* ZeroFXReverbApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		91236D541B08F52D00734C5E /* ZeroFXReverbFramework */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91236D6C1B08F52E00734C5E /* Build configuration list for PBXNativeTarget "ZeroFXReverbFramework" */;
+			buildPhases = (
+				91236D501B08F52D00734C5E /* Sources */,
+				91236D511B08F52D00734C5E /* Frameworks */,
+				91236D521B08F52D00734C5E /* Headers */,
+				91236D531B08F52D00734C5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZeroFXReverbFramework;
+			productName = "FilterDemoFramework-iOS";
+			productReference = 91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		91236D761B08F59300734C5E /* ZeroFXReverbAppExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91236D821B08F59300734C5E /* Build configuration list for PBXNativeTarget "ZeroFXReverbAppExtension" */;
+			buildPhases = (
+				91236D731B08F59300734C5E /* Sources */,
+				91236D741B08F59300734C5E /* Frameworks */,
+				91236D751B08F59300734C5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9152BF271B0957AC00D8C6A4 /* PBXTargetDependency */,
+			);
+			name = ZeroFXReverbAppExtension;
+			productName = "FilterDemoAppExtension-iOS";
+			productReference = 91236D771B08F59300734C5E /* ZeroFXReverbAppExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		91D3DA371B027F31008FFFBB /* AUv3Host */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91D3DA521B027F32008FFFBB /* Build configuration list for PBXNativeTarget "AUv3Host" */;
+			buildPhases = (
+				91D3DA341B027F31008FFFBB /* Sources */,
+				91D3DA351B027F31008FFFBB /* Frameworks */,
+				91D3DA361B027F31008FFFBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AUv3Host;
+			productName = "SwiftAUHost-iOS";
+			productReference = 91D3DA381B027F31008FFFBB /* AUv3Host.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		91D3DA0C1B023C03008FFFBB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1200;
+				TargetAttributes = {
+					91236D0C1B08F42B00734C5E = {
+						CreatedOnToolsVersion = 7.0;
+						LastSwiftMigration = 1200;
+					};
+					91236D541B08F52D00734C5E = {
+						CreatedOnToolsVersion = 7.0;
+						LastSwiftMigration = 1200;
+					};
+					91236D761B08F59300734C5E = {
+						CreatedOnToolsVersion = 7.0;
+						LastSwiftMigration = 1200;
+					};
+					91D3DA371B027F31008FFFBB = {
+						CreatedOnToolsVersion = 7.0;
+					};
+				};
+			};
+			buildConfigurationList = 91D3DA0F1B023C03008FFFBB /* Build configuration list for PBXProject "ZeroFXReverb" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 91D3DA0B1B023C03008FFFBB;
+			productRefGroup = 91D3DA171B023C1E008FFFBB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				91236D0C1B08F42B00734C5E /* ZeroFXReverbApp */,
+				91236D761B08F59300734C5E /* ZeroFXReverbAppExtension */,
+				91236D541B08F52D00734C5E /* ZeroFXReverbFramework */,
+				91D3DA371B027F31008FFFBB /* AUv3Host */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		91236D0B1B08F42B00734C5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0846B34A1BD846E200E0A540 /* Main.storyboard in Resources */,
+				080438FD1BC4A0E000DD6D3C /* LaunchScreen.storyboard in Resources */,
+				080438FC1BC4A0E000DD6D3C /* Assets.xcassets in Resources */,
+				0846B3501BD848CC00E0A540 /* ZeroReverbUserManual.pdf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91236D531B08F52D00734C5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91236D751B08F59300734C5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08ECBCFA1BD01AE2007C8EDC /* ZeroReverbLogo.png in Resources */,
+				080439211BC8883900DD6D3C /* MainInterface.storyboard in Resources */,
+				08ECBCF21BCCB0A7007C8EDC /* Blamsoft.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91D3DA361B027F31008FFFBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91802C7F1B0408E600B75FE2 /* Main.storyboard in Resources */,
+				91D3DA451B027F31008FFFBB /* LaunchScreen.storyboard in Resources */,
+				91D3DA421B027F31008FFFBB /* Images.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		91236D091B08F42B00734C5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				080439001BC4A0E000DD6D3C /* ViewController.swift in Sources */,
+				0846B34E1BD847AF00E0A540 /* UserManualViewController.swift in Sources */,
+				080438FB1BC4A0E000DD6D3C /* AppDelegate.swift in Sources */,
+				91236D8A1B08F66200734C5E /* SimplePlayEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91236D501B08F52D00734C5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				080438ED1BC49FD200DD6D3C /* ReverbAU.mm in Sources */,
+				080438F11BC49FED00DD6D3C /* ReverbView.swift in Sources */,
+				0804390B1BC5E1D200DD6D3C /* reverb.cpp in Sources */,
+				08ECBCF71BCF27E9007C8EDC /* LinearSlider.swift in Sources */,
+				080438F01BC49FE700DD6D3C /* ReverbViewController.swift in Sources */,
+				0804391E1BC77B6F00DD6D3C /* CircularSlider.swift in Sources */,
+				080438EC1BC49FCC00DD6D3C /* DSPKernel.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91236D731B08F59300734C5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				080439071BC4A19B00DD6D3C /* ZeroFXReverbAppEx.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91D3DA341B027F31008FFFBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				91D3DA3D1B027F31008FFFBB /* ViewController.swift in Sources */,
+				91D3DA3B1B027F31008FFFBB /* AppDelegate.swift in Sources */,
+				91236D891B08F66200734C5E /* SimplePlayEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		91236D691B08F52E00734C5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 91236D541B08F52D00734C5E /* ZeroFXReverbFramework */;
+			targetProxy = 91236D681B08F52E00734C5E /* PBXContainerItemProxy */;
+		};
+		91236D801B08F59300734C5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 91236D761B08F59300734C5E /* ZeroFXReverbAppExtension */;
+			targetProxy = 91236D7F1B08F59300734C5E /* PBXContainerItemProxy */;
+		};
+		9152BF271B0957AC00D8C6A4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 91236D541B08F52D00734C5E /* ZeroFXReverbFramework */;
+			targetProxy = 9152BF261B0957AC00D8C6A4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		080438F51BC4A0E000DD6D3C /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				080438F61BC4A0E000DD6D3C /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			path = ../ZeroFXReverbApp/Base.lproj;
+			sourceTree = "<group>";
+		};
+		0804391F1BC8883900DD6D3C /* MainInterface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				080439201BC8883900DD6D3C /* Base */,
+			);
+			name = MainInterface.storyboard;
+			sourceTree = "<group>";
+		};
+		0846B3481BD846E200E0A540 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0846B3491BD846E200E0A540 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		08ECBCF01BCCB0A7007C8EDC /* Blamsoft.png */ = {
+			isa = PBXVariantGroup;
+			children = (
+				08ECBCF11BCCB0A7007C8EDC /* Base */,
+			);
+			name = Blamsoft.png;
+			sourceTree = "<group>";
+		};
+		08ECBCF81BD01AE2007C8EDC /* ZeroReverbLogo.png */ = {
+			isa = PBXVariantGroup;
+			children = (
+				08ECBCF91BD01AE2007C8EDC /* Base */,
+			);
+			name = ZeroReverbLogo.png;
+			sourceTree = "<group>";
+		};
+		91802C7D1B0408E600B75FE2 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				91802C7E1B0408E600B75FE2 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		91D3DA431B027F31008FFFBB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				91D3DA441B027F31008FFFBB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		91236D281B08F42B00734C5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ZeroFXReverbApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb;
+				PRODUCT_NAME = ZeroFXReverbApp;
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		91236D291B08F42B00734C5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ZeroFXReverbApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb;
+				PRODUCT_NAME = ZeroFXReverbApp;
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		91236D6D1B08F52E00734C5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ZeroFXReverbFramework/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbFramework;
+				PRODUCT_NAME = ZeroFXReverbFramework;
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		91236D6E1B08F52E00734C5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ZeroFXReverbFramework/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbFramework;
+				PRODUCT_NAME = ZeroFXReverbFramework;
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		91236D831B08F59300734C5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ZeroFXReverbAppExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb.AppExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		91236D841B08F59300734C5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ZeroFXReverbAppExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb.AppExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		91D3DA101B023C03008FFFBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				ONLY_ACTIVE_ARCH = YES;
+				TOOLCHAINS = default;
+			};
+			name = Debug;
+		};
+		91D3DA111B023C03008FFFBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TOOLCHAINS = default;
+			};
+			name = Release;
+		};
+		91D3DA531B027F32008FFFBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = AUv3Host/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.AUv3Host;
+				PRODUCT_NAME = AUv3Host;
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		91D3DA541B027F32008FFFBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = AUv3Host/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.AUv3Host;
+				PRODUCT_NAME = AUv3Host;
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		91236D271B08F42B00734C5E /* Build configuration list for PBXNativeTarget "ZeroFXReverbApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91236D281B08F42B00734C5E /* Debug */,
+				91236D291B08F42B00734C5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91236D6C1B08F52E00734C5E /* Build configuration list for PBXNativeTarget "ZeroFXReverbFramework" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91236D6D1B08F52E00734C5E /* Debug */,
+				91236D6E1B08F52E00734C5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91236D821B08F59300734C5E /* Build configuration list for PBXNativeTarget "ZeroFXReverbAppExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91236D831B08F59300734C5E /* Debug */,
+				91236D841B08F59300734C5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91D3DA0F1B023C03008FFFBB /* Build configuration list for PBXProject "ZeroFXReverb" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91D3DA101B023C03008FFFBB /* Debug */,
+				91D3DA111B023C03008FFFBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91D3DA521B027F32008FFFBB /* Build configuration list for PBXNativeTarget "AUv3Host" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91D3DA531B027F32008FFFBB /* Debug */,
+				91D3DA541B027F32008FFFBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 91D3DA0C1B023C03008FFFBB /* Project object */;
+}
