@@ -41,6 +41,24 @@
 		91E715C41B0AABAB00BD598C /* ZeroFXReverbFramework.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */; };
 		927A95A11B1D3FFF007C1F90 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927A95A01B1D3FFF007C1F90 /* AudioToolbox.framework */; };
 		927A95A31B1D400C007C1F90 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927A95A21B1D400C007C1F90 /* AVFoundation.framework */; };
+		A40000011B08F52D00734C5E /* reverb.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 080439091BC5E1D200DD6D3C /* reverb.cpp */; };
+		A40000031B08F52D00734C5E /* ReverbAU.mm in Sources */ = {isa = PBXBuildFile; fileRef = 080438DA1BC49F9300DD6D3C /* ReverbAU.mm */; };
+		A40000041B08F52D00734C5E /* DSPKernel.mm in Sources */ = {isa = PBXBuildFile; fileRef = 080438D81BC49F9300DD6D3C /* DSPKernel.mm */; };
+		A40000051B08F52D00734C5E /* ReverbAU.h in Headers */ = {isa = PBXBuildFile; fileRef = 080438D91BC49F9300DD6D3C /* ReverbAU.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A40000061B08F52D00734C5E /* ZeroFXReverbFramework.h in Headers */ = {isa = PBXBuildFile; fileRef = 080438DB1BC49F9300DD6D3C /* ZeroFXReverbFramework.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A40000071B08F52D00734C5E /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A50000081B08F52D00734C5E /* AudioToolbox.framework */; };
+		A40000081B08F52D00734C5E /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A50000091B08F52D00734C5E /* AVFoundation.framework */; };
+		A40000091B08F59300734C5E /* ZeroReverbAUFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = A50000051B08F59300734C5E /* ZeroReverbAUFactory.m */; };
+		A400000A1B08F59300734C5E /* ZeroFXReverbFramework.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000021B08F52D00734C5E /* ZeroFXReverbFramework.framework */; };
+		A400000B1B08F59300734C5E /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A50000081B08F52D00734C5E /* AudioToolbox.framework */; };
+		A400000C1B08F59300734C5E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A500000A1B08F59300734C5E /* Foundation.framework */; };
+		A40000131B08F59300734C5E /* CoreAudioKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A500000B1B08F59300734C5E /* CoreAudioKit.framework */; };
+		A400000D1B08F42B00734C5E /* ZeroReverbMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50000011B08F42B00734C5E /* ZeroReverbMacApp.swift */; };
+		A400000E1B08F42B00734C5E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A50000041B08F42B00734C5E /* PrivacyInfo.xcprivacy */; };
+		A400000F1B08F42B00734C5E /* ZeroFXReverbFramework.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000021B08F52D00734C5E /* ZeroFXReverbFramework.framework */; };
+		A40000101B08F42B00734C5E /* ZeroFXReverbFramework.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A10000021B08F52D00734C5E /* ZeroFXReverbFramework.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A40000111B08F42B00734C5E /* ZeroReverbMacExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A20000021B08F59300734C5E /* ZeroReverbMacExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A40000121B08F42B00734C5E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A50000041B08F42B00734C5E /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -65,6 +83,27 @@
 			remoteGlobalIDString = 91236D541B08F52D00734C5E;
 			remoteInfo = "FilterDemoFramework-iOS";
 		};
+		A10000071B08F52D00734C5E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91D3DA0C1B023C03008FFFBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000011B08F52D00734C5E;
+			remoteInfo = ZeroReverbMacFramework;
+		};
+		A10000081B08F52D00734C5E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91D3DA0C1B023C03008FFFBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000011B08F52D00734C5E;
+			remoteInfo = ZeroReverbMacFramework;
+		};
+		A20000091B08F59300734C5E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91D3DA0C1B023C03008FFFBB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A20000011B08F59300734C5E;
+			remoteInfo = ZeroReverbMacExtension;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -86,6 +125,28 @@
 			dstSubfolderSpec = 13;
 			files = (
 				91236D811B08F59300734C5E /* ZeroFXReverbAppExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000061B08F42B00734C5E /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				A40000101B08F42B00734C5E /* ZeroFXReverbFramework.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000071B08F42B00734C5E /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A40000111B08F42B00734C5E /* ZeroReverbMacExtension.appex in Embed App Extensions */,
 			);
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -136,6 +197,21 @@
 		91D3DA441B027F31008FFFBB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		927A95A01B1D3FFF007C1F90 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS9.0.sdk/System/Library/Frameworks/AudioToolbox.framework; sourceTree = DEVELOPER_DIR; };
 		927A95A21B1D400C007C1F90 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS9.0.sdk/System/Library/Frameworks/AVFoundation.framework; sourceTree = DEVELOPER_DIR; };
+		A10000021B08F52D00734C5E /* ZeroFXReverbFramework.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ZeroFXReverbFramework.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000021B08F59300734C5E /* ZeroReverbMacExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ZeroReverbMacExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A30000021B08F42B00734C5E /* ZeroReverbMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZeroReverbMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A50000011B08F42B00734C5E /* ZeroReverbMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZeroReverbMacApp.swift; sourceTree = "<group>"; };
+		A50000021B08F42B00734C5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A50000031B08F42B00734C5E /* ZeroReverbMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ZeroReverbMac.entitlements; sourceTree = "<group>"; };
+		A50000041B08F42B00734C5E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+		A50000051B08F59300734C5E /* ZeroReverbAUFactory.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ZeroReverbAUFactory.m; sourceTree = "<group>"; };
+		A50000061B08F59300734C5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A50000071B08F59300734C5E /* ZeroReverbMacExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ZeroReverbMacExtension.entitlements; sourceTree = "<group>"; };
+		A50000081B08F52D00734C5E /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		A50000091B08F52D00734C5E /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		A500000A1B08F59300734C5E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		A500000B1B08F59300734C5E /* CoreAudioKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudioKit.framework; path = System/Library/Frameworks/CoreAudioKit.framework; sourceTree = SDKROOT; };
+		A500000C1B08F52D00734C5E /* ReverbPresets.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = ReverbPresets.hpp; path = ZeroFXReverbFramework/ReverbPresets.hpp; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -171,6 +247,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A10000041B08F52D00734C5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A40000071B08F52D00734C5E /* AudioToolbox.framework in Frameworks */,
+				A40000081B08F52D00734C5E /* AVFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A20000041B08F59300734C5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A400000A1B08F59300734C5E /* ZeroFXReverbFramework.framework in Frameworks */,
+				A400000B1B08F59300734C5E /* AudioToolbox.framework in Frameworks */,
+				A400000C1B08F59300734C5E /* Foundation.framework in Frameworks */,
+				A40000131B08F59300734C5E /* CoreAudioKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000041B08F42B00734C5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A400000F1B08F42B00734C5E /* ZeroFXReverbFramework.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -195,6 +299,7 @@
 			children = (
 				0804390A1BC5E1D200DD6D3C /* reverb.h */,
 				080439091BC5E1D200DD6D3C /* reverb.cpp */,
+				A500000C1B08F52D00734C5E /* ReverbPresets.hpp */,
 				080438D61BC49F9300DD6D3C /* BufferedAudioBus.hpp */,
 				080438D71BC49F9300DD6D3C /* DSPKernel.hpp */,
 				080438D81BC49F9300DD6D3C /* DSPKernel.mm */,
@@ -235,12 +340,36 @@
 			path = Utility;
 			sourceTree = SOURCE_ROOT;
 		};
+		A60000011B08F42B00734C5E /* ZeroReverbMac */ = {
+			isa = PBXGroup;
+			children = (
+				A50000011B08F42B00734C5E /* ZeroReverbMacApp.swift */,
+				A50000021B08F42B00734C5E /* Info.plist */,
+				A50000031B08F42B00734C5E /* ZeroReverbMac.entitlements */,
+			);
+			path = ZeroReverbMac;
+			sourceTree = "<group>";
+		};
+		A60000021B08F59300734C5E /* ZeroReverbMacExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A50000051B08F59300734C5E /* ZeroReverbAUFactory.m */,
+				A50000061B08F59300734C5E /* Info.plist */,
+				A50000071B08F59300734C5E /* ZeroReverbMacExtension.entitlements */,
+			);
+			path = ZeroReverbMacExtension;
+			sourceTree = "<group>";
+		};
 		9152BF2B1B0958E500D8C6A4 /* Frameworks and Libraries */ = {
 			isa = PBXGroup;
 			children = (
 				927A95A21B1D400C007C1F90 /* AVFoundation.framework */,
 				927A95A01B1D3FFF007C1F90 /* AudioToolbox.framework */,
 				9152BF291B0958E100D8C6A4 /* CoreAudioKit.framework */,
+				A50000081B08F52D00734C5E /* AudioToolbox.framework */,
+				A50000091B08F52D00734C5E /* AVFoundation.framework */,
+				A500000A1B08F59300734C5E /* Foundation.framework */,
+				A500000B1B08F59300734C5E /* CoreAudioKit.framework */,
 			);
 			name = "Frameworks and Libraries";
 			sourceTree = "<group>";
@@ -254,6 +383,9 @@
 				91236D0E1B08F42B00734C5E /* ZeroFXReverbApp */,
 				91236D561B08F52D00734C5E /* ZeroFXReverbFramework */,
 				91236D781B08F59300734C5E /* ZeroFXReverbAppExtension */,
+				A60000011B08F42B00734C5E /* ZeroReverbMac */,
+				A60000021B08F59300734C5E /* ZeroReverbMacExtension */,
+				A50000041B08F42B00734C5E /* PrivacyInfo.xcprivacy */,
 				9152BF2B1B0958E500D8C6A4 /* Frameworks and Libraries */,
 				91D3DA171B023C1E008FFFBB /* Products */,
 			);
@@ -266,6 +398,9 @@
 				91236D0D1B08F42B00734C5E /* ZeroFXReverbApp.app */,
 				91236D551B08F52D00734C5E /* ZeroFXReverbFramework.framework */,
 				91236D771B08F59300734C5E /* ZeroFXReverbAppExtension.appex */,
+				A30000021B08F42B00734C5E /* ZeroReverbMac.app */,
+				A10000021B08F52D00734C5E /* ZeroFXReverbFramework.framework */,
+				A20000021B08F59300734C5E /* ZeroReverbMacExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -293,6 +428,15 @@
 				080438EF1BC49FDE00DD6D3C /* ZeroFXReverbFramework.h in Headers */,
 				080438EE1BC49FD900DD6D3C /* ReverbAU.h in Headers */,
 				0804390C1BC5E1D200DD6D3C /* reverb.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000051B08F52D00734C5E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A40000051B08F52D00734C5E /* ReverbAU.h in Headers */,
+				A40000061B08F52D00734C5E /* ZeroFXReverbFramework.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -373,6 +517,63 @@
 			productReference = 91D3DA381B027F31008FFFBB /* AUv3Host.app */;
 			productType = "com.apple.product-type.application";
 		};
+		A10000011B08F52D00734C5E /* ZeroReverbMacFramework */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000091B08F52D00734C5E /* Build configuration list for PBXNativeTarget "ZeroReverbMacFramework" */;
+			buildPhases = (
+				A10000031B08F52D00734C5E /* Sources */,
+				A10000041B08F52D00734C5E /* Frameworks */,
+				A10000051B08F52D00734C5E /* Headers */,
+				A10000061B08F52D00734C5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZeroReverbMacFramework;
+			productName = ZeroReverbMacFramework;
+			productReference = A10000021B08F52D00734C5E /* ZeroFXReverbFramework.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		A20000011B08F59300734C5E /* ZeroReverbMacExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A20000061B08F59300734C5E /* Build configuration list for PBXNativeTarget "ZeroReverbMacExtension" */;
+			buildPhases = (
+				A20000031B08F59300734C5E /* Sources */,
+				A20000041B08F59300734C5E /* Frameworks */,
+				A20000051B08F59300734C5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A100000C1B08F52D00734C5E /* PBXTargetDependency */,
+			);
+			name = ZeroReverbMacExtension;
+			productName = ZeroReverbMacExtension;
+			productReference = A20000021B08F59300734C5E /* ZeroReverbMacExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A30000011B08F42B00734C5E /* ZeroReverbMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A30000081B08F42B00734C5E /* Build configuration list for PBXNativeTarget "ZeroReverbMac" */;
+			buildPhases = (
+				A30000031B08F42B00734C5E /* Sources */,
+				A30000041B08F42B00734C5E /* Frameworks */,
+				A30000051B08F42B00734C5E /* Resources */,
+				A30000061B08F42B00734C5E /* Embed Frameworks */,
+				A30000071B08F42B00734C5E /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A100000D1B08F52D00734C5E /* PBXTargetDependency */,
+				A200000A1B08F59300734C5E /* PBXTargetDependency */,
+			);
+			name = ZeroReverbMac;
+			productName = ZeroReverbMac;
+			productReference = A30000021B08F42B00734C5E /* ZeroReverbMac.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -396,6 +597,15 @@
 					91D3DA371B027F31008FFFBB = {
 						CreatedOnToolsVersion = 7.0;
 					};
+					A10000011B08F52D00734C5E = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A20000011B08F59300734C5E = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A30000011B08F42B00734C5E = {
+						CreatedOnToolsVersion = 16.0;
+					};
 				};
 			};
 			buildConfigurationList = 91D3DA0F1B023C03008FFFBB /* Build configuration list for PBXProject "ZeroFXReverb" */;
@@ -415,6 +625,9 @@
 				91236D761B08F59300734C5E /* ZeroFXReverbAppExtension */,
 				91236D541B08F52D00734C5E /* ZeroFXReverbFramework */,
 				91D3DA371B027F31008FFFBB /* AUv3Host */,
+				A30000011B08F42B00734C5E /* ZeroReverbMac */,
+				A20000011B08F59300734C5E /* ZeroReverbMacExtension */,
+				A10000011B08F52D00734C5E /* ZeroReverbMacFramework */,
 			);
 		};
 /* End PBXProject section */
@@ -428,6 +641,7 @@
 				080438FD1BC4A0E000DD6D3C /* LaunchScreen.storyboard in Resources */,
 				080438FC1BC4A0E000DD6D3C /* Assets.xcassets in Resources */,
 				0846B3501BD848CC00E0A540 /* ZeroReverbUserManual.pdf in Resources */,
+				A40000121B08F42B00734C5E /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -455,6 +669,28 @@
 				91802C7F1B0408E600B75FE2 /* Main.storyboard in Resources */,
 				91D3DA451B027F31008FFFBB /* LaunchScreen.storyboard in Resources */,
 				91D3DA421B027F31008FFFBB /* Images.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000061B08F52D00734C5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A20000051B08F59300734C5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000051B08F42B00734C5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A400000E1B08F42B00734C5E /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -504,6 +740,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A10000031B08F52D00734C5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A40000011B08F52D00734C5E /* reverb.cpp in Sources */,
+				A40000031B08F52D00734C5E /* ReverbAU.mm in Sources */,
+				A40000041B08F52D00734C5E /* DSPKernel.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A20000031B08F59300734C5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A40000091B08F59300734C5E /* ZeroReverbAUFactory.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000031B08F42B00734C5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A400000D1B08F42B00734C5E /* ZeroReverbMacApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -521,6 +783,21 @@
 			isa = PBXTargetDependency;
 			target = 91236D541B08F52D00734C5E /* ZeroFXReverbFramework */;
 			targetProxy = 9152BF261B0957AC00D8C6A4 /* PBXContainerItemProxy */;
+		};
+		A100000C1B08F52D00734C5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000011B08F52D00734C5E /* ZeroReverbMacFramework */;
+			targetProxy = A10000071B08F52D00734C5E /* PBXContainerItemProxy */;
+		};
+		A100000D1B08F52D00734C5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000011B08F52D00734C5E /* ZeroReverbMacFramework */;
+			targetProxy = A10000081B08F52D00734C5E /* PBXContainerItemProxy */;
+		};
+		A200000A1B08F59300734C5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A20000011B08F59300734C5E /* ZeroReverbMacExtension */;
+			targetProxy = A20000091B08F59300734C5E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -606,7 +883,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -629,7 +906,7 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb;
@@ -661,12 +938,13 @@
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 572SWLVR4Z;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
@@ -681,11 +959,12 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb;
 				PRODUCT_NAME = ZeroFXReverbApp;
 				PROVISIONING_PROFILE = "";
+				PROVISIONING_PROFILE_SPECIFIER = "Zero Reverb App Store";
 				SDKROOT = iphoneos;
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 5.0;
@@ -715,7 +994,7 @@
 				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
@@ -741,7 +1020,7 @@
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbFramework;
@@ -780,7 +1059,7 @@
 				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
@@ -800,7 +1079,7 @@
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbFramework;
 				PRODUCT_NAME = ZeroFXReverbFramework;
@@ -837,7 +1116,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -859,7 +1138,7 @@
 				INFOPLIST_FILE = ZeroFXReverbAppExtension/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb.AppExtension;
@@ -891,12 +1170,13 @@
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 572SWLVR4Z;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
@@ -910,11 +1190,12 @@
 				INFOPLIST_FILE = ZeroFXReverbAppExtension/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverb.AppExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
+				PROVISIONING_PROFILE_SPECIFIER = "Zero Reverb Extension App Store";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
@@ -1018,7 +1299,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -1039,7 +1320,7 @@
 				INFOPLIST_FILE = AUv3Host/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.AUv3Host;
@@ -1073,7 +1354,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -1088,7 +1369,7 @@
 				INFOPLIST_FILE = AUv3Host/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.2.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.AUv3Host;
 				PRODUCT_NAME = AUv3Host;
@@ -1097,6 +1378,202 @@
 				SWIFT_VERSION = 3.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+
+		A100000A1B08F52D00734C5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = ZeroFXReverbFramework/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbMac.Framework;
+				PRODUCT_NAME = ZeroFXReverbFramework;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		A100000B1B08F52D00734C5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = 572SWLVR4Z;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				INFOPLIST_FILE = ZeroFXReverbFramework/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbMac.Framework;
+				PRODUCT_NAME = ZeroFXReverbFramework;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		A20000071B08F59300734C5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_ENTITLEMENTS = ZeroReverbMacExtension/ZeroReverbMacExtension.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ZeroFXReverbFramework";
+				INFOPLIST_FILE = ZeroReverbMacExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbMac.AppExtension;
+				PRODUCT_NAME = ZeroReverbMacExtension;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A20000081B08F59300734C5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_ENTITLEMENTS = ZeroReverbMacExtension/ZeroReverbMacExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 572SWLVR4Z;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ZeroFXReverbFramework";
+				INFOPLIST_FILE = ZeroReverbMacExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbMac.AppExtension;
+				PRODUCT_NAME = ZeroReverbMacExtension;
+				PROVISIONING_PROFILE_SPECIFIER = "Zero Reverb Mac Extension App Store";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A30000091B08F42B00734C5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_ENTITLEMENTS = ZeroReverbMac/ZeroReverbMac.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = ZeroReverbMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbMac;
+				PRODUCT_NAME = ZeroReverbMac;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A300000A1B08F42B00734C5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_ENTITLEMENTS = ZeroReverbMac/ZeroReverbMac.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 572SWLVR4Z;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				INFOPLIST_FILE = ZeroReverbMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blamsoft.ZeroReverbMac;
+				PRODUCT_NAME = ZeroReverbMac;
+				PROVISIONING_PROFILE_SPECIFIER = "Zero Reverb Mac App Store";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -1144,6 +1621,33 @@
 			buildConfigurations = (
 				91D3DA531B027F32008FFFBB /* Debug */,
 				91D3DA541B027F32008FFFBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000091B08F52D00734C5E /* Build configuration list for PBXNativeTarget "ZeroReverbMacFramework" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000A1B08F52D00734C5E /* Debug */,
+				A100000B1B08F52D00734C5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A20000061B08F59300734C5E /* Build configuration list for PBXNativeTarget "ZeroReverbMacExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A20000071B08F59300734C5E /* Debug */,
+				A20000081B08F59300734C5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A30000081B08F42B00734C5E /* Build configuration list for PBXNativeTarget "ZeroReverbMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A30000091B08F42B00734C5E /* Debug */,
+				A300000A1B08F42B00734C5E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

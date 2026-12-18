@@ -34,6 +34,20 @@ class ViewController: UIViewController {
     
 	override func viewDidLoad() {
 		super.viewDidLoad()
+
+        let hostNote = UILabel()
+        hostNote.translatesAutoresizingMaskIntoConstraints = false
+        hostNote.numberOfLines = 0
+        hostNote.textAlignment = .center
+        hostNote.font = UIFont.systemFont(ofSize: 13)
+        hostNote.textColor = UIColor.darkGray
+        hostNote.text = "Load Zero Reverb as an AUv3 plug-in in GarageBand, AUM, or another Audio Unit host. This screen only installs and previews it."
+        view.addSubview(hostNote)
+        NSLayoutConstraint.activate([
+            hostNote.leadingAnchor.constraint(equalTo: view.layoutMarginsGuide.leadingAnchor),
+            hostNote.trailingAnchor.constraint(equalTo: view.layoutMarginsGuide.trailingAnchor),
+            hostNote.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 4),
+        ])
 		
 		// Set up the plug-in's custom view.
 		embedPlugInView()
