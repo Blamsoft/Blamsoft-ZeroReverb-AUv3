@@ -436,6 +436,8 @@ class mydsp {
             IOTA = IOTA+1;
         }
     }
+	int samplingFrequency() const { return fSamplingFreq; }
+	float stateEnergy() const;
 };
 
 #define REVERB_UPDATE_DIVIDER 64
@@ -479,7 +481,8 @@ private:
 	TJBox_Float32 reverb_mix_value;
 	TJBox_Float32 reverb_mix_value_filtered;
 	TJBox_Float32 reverb_mix_value_filtered_prev;
-	// functions
+	void apply_sliders(float time_mid, float time_low, float crossover_hz, float damping_khz, float delay_seconds);
+	void capture_properties_and_apply();
 	// GUI Interface
 	class data_t const *const properties;
 public:
@@ -492,5 +495,15 @@ public:
 	reverb_t(data_t const *const properties_init);
     ~reverb_t();
 	void tick(int system_sample_rate, TJBox_Float32 *sample);
-	void reset(void);
+	// Rebuild delay lengths at the host rate and clear every buffer.
+	// Parameter goals are reapplied so a reset does not restore the
+	// Faust factory slider defaults or a 44100-only delay network.
+	void reset(int system_sample_rate, float time_mid, float time_low, float crossover_hz, float damping_khz, float delay_seconds, float mix);
+	int silenceCounter() const { return silence_counter; }
+	int updateCounter() const { return update_counter; }
+	float dryWet() const { return dry_wet; }
+	float smootherCoeff() const { return iir_new; }
+	int samplingFrequency() const { return zita_rev1_stereo->samplingFrequency(); }
+	float stateEnergy() const { return zita_rev1_stereo->stateEnergy(); }
+	bool coefficientsFinite() const;
 };
