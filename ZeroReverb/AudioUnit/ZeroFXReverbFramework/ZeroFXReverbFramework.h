@@ -6,7 +6,11 @@
 	Header for the embedded ZeroFXReverbFramework.
 */
 
+#if TARGET_OS_IPHONE
 @import UIKit;
+#else
+@import Foundation;
+#endif
 
 //! Project version number for ZeroFXReverbFramework.
 FOUNDATION_EXPORT double ZeroFXReverbFramework_VersionNumber;
